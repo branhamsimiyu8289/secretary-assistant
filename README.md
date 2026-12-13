@@ -1,4 +1,4 @@
-# Thika Matatu SACCO Assistant
+# Thika Matatu SACCO AI Assistant
 
 A command-line assistant that uses Google's Gemini API to answer common member
 questions about account balances, meeting times, and membership fees. The sample
